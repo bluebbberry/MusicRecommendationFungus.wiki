@@ -13,4 +13,10 @@ In its behaviour its similar to that of a fungus (hence the name):
 
 ![https://camo.githubusercontent.com/1c216bcc1276822f700018a4cf5e44cdbd5ece622e7d719352127d65e6adef34/68747470733a2f2f63646e2e73686f706966792e636f6d2f732f66696c65732f312f303030332f303034312f373033382f66696c65732f4c6966656379636c655f477265656e5f56332e706e673f763d31363136313836313938](https://camo.githubusercontent.com/1c216bcc1276822f700018a4cf5e44cdbd5ece622e7d719352127d65e6adef34/68747470733a2f2f63646e2e73686f706966792e636f6d2f732f66696c65732f312f303030332f303034312f373033382f66696c65732f4c6966656379636c655f477265656e5f56332e706e673f763d31363136313836313938)
 
+The shared model data can be thought of as the spores, which are also used by other fungi to adjust their models. The resulting AI chats available to the users are the "fruits" of the fungi.
+
+Roughly, a fungi's behaviour is defined by a protocol, for example the SPORE protocol:
+
+
+
 Together with other similar agents, it result in a decentralized, federated web of AI agents that work on open, shared data and are open to communities. Everybody should be able to set up their own fungus service and help to grow an AI model of their choice. I call this the "fungiverse" or "mycelial web".
