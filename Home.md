@@ -18,3 +18,5 @@ The shared model data can be thought of as the spores, which are also used by ot
 Roughly, a fungi's behaviour is defined by a protocol, for example the [SPORE](https://github.com/bluebbberry/MusicRecommendationFungus/wiki/SPORE%E2%80%90Protocol-v0.1)-protocol.
 
 Together with other similar agents, it result in a decentralized, federated web of AI agents that work on open, shared data and are open to communities. Everybody should be able to set up their own fungus service and help to grow an AI model of their choice. I call this the "fungiverse" or "mycelial web".
+
+See [here](https://github.com/bluebbberry/MusicRecommendationFungus/wiki/Technical-Description-of-a-fungus-web-service) for a more technical description.
