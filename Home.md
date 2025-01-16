@@ -20,6 +20,4 @@ In its behaviour its similar to that of a fungus (hence the name):
 
 The shared model data can be thought of as the spores, which are also used by other fungi to adjust their models. The resulting AI chats available to the users are the "fruits" of the fungi.
 
-Roughly, a fungi's behaviour is defined by a protocol, for example the [SPORE](https://github.com/bluebbberry/MusicRecommendationFungus/wiki/SPORE%E2%80%90Protocol-v0.1)-protocol.
-
-See [here](https://github.com/bluebbberry/MusicRecommendationFungus/wiki/Technical-Description-of-a-fungus-web-service) for a more technical description.
+Roughly, a fungi's behaviour is defined by a protocol, for example the SPORE-protocol, which is explained [here](https://github.com/bluebbberry/MusicRecommendationFungus/wiki/SPORE%E2%80%90Protocol-v0.1). See [here](https://github.com/bluebbberry/MusicRecommendationFungus/wiki/Technical-Description-of-a-fungus-web-service) for a more technical description.
