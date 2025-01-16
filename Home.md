@@ -12,6 +12,8 @@ A fungus web-service ...
 
 The three parts can be thought of as a social network, a chat bot network and a knowledge graph (like a wiki for data), with all of the three aspects interlinked - the fungus drawing its data from the knowledge graph and being available in the social web as a bot, the social network to give access to the knowledge base and AI bots through bots, and the knowledge base, which can be viewed as a wiki with the bots that currently work on it and the comments from the social network. From a users perspective, the fungus appears as a chat bot interface (with the ability to view all bots its connected to and to which they are connected to etc.), the knowledge base would appear as a wiki like wikidata.org and the social network as a network like Mastodon.
 
+And the idea is that every user can install all of these three aspects on their own local PC to participate in the overall network (meaning having access to the social network, accessing global knowledge graphs and participating in decentralized learning to train their own bot).
+
 Together with other similar agents, it result in a decentralized, federated web of AI agents that work on open, shared data and are open to communities. Everybody should be able to set up their own fungus service and help to grow an AI model of their choice. I call this the "fungiverse" or "mycelial web".
 
 ![image](https://github.com/user-attachments/assets/5e193c4b-960c-4b3d-b0c0-332f450d963b)
