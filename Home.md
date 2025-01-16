@@ -18,7 +18,7 @@ Together with other similar agents, it result in a decentralized, federated web 
 
 ![image](https://github.com/user-attachments/assets/5e193c4b-960c-4b3d-b0c0-332f450d963b)
 
-In its behaviour its similar to that of a fungus (hence the name):
+Coming back to the AI-part of it - its behaviour is similar to that of a real-world fungus (hence the name):
 
 ![https://camo.githubusercontent.com/1c216bcc1276822f700018a4cf5e44cdbd5ece622e7d719352127d65e6adef34/68747470733a2f2f63646e2e73686f706966792e636f6d2f732f66696c65732f312f303030332f303034312f373033382f66696c65732f4c6966656379636c655f477265656e5f56332e706e673f763d31363136313836313938](https://camo.githubusercontent.com/1c216bcc1276822f700018a4cf5e44cdbd5ece622e7d719352127d65e6adef34/68747470733a2f2f63646e2e73686f706966792e636f6d2f732f66696c65732f312f303030332f303034312f373033382f66696c65732f4c6966656379636c655f477265656e5f56332e706e673f763d31363136313836313938)
 
