@@ -10,6 +10,8 @@ A fungus web-service ...
 - writes and reads data from the semantic web to collaborate with other fungi agents (this would ideally done with decentralized technology like solid pods, or other knowledge graphs, e.g. like [wikidata.org](http://wikidata.org/) or an own fuseki server)
 - develops a shared AI model (which is also written to the semantic web) based on decentralized federated learning (which would be ideally be based on something like FlowerAi, but isn't at the moment)
 
+The three parts can be thought of as a social network, a chat bot network and a knowledge graph (like a wiki for data), with all of the three aspects interlinked - the fungus drawing its data from the knowledge graph and being available in the social web as a bot, the social network to give access to the knowledge base and AI bots through bots, and the knowledge base, which can be viewed as a wiki with the bots that currently work on it and the comments from the social network. From a users perspective, the fungus appears as a chat bot interface (with the ability to view all bots its connected to and to which they are connected to etc.), the knowledge base would appear as a wiki like wikidata.org and the social network as a network like Mastodon.
+
 Together with other similar agents, it result in a decentralized, federated web of AI agents that work on open, shared data and are open to communities. Everybody should be able to set up their own fungus service and help to grow an AI model of their choice. I call this the "fungiverse" or "mycelial web".
 
 ![image](https://github.com/user-attachments/assets/5e193c4b-960c-4b3d-b0c0-332f450d963b)
